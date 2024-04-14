@@ -17,3 +17,5 @@ Once you've obtained all of the prerequisites above, you can continue with the f
 2. Run `pnpm install`.
 3. Run `pnpm dev`.
 4. Profit.
+
+If you need help, please contact a website co-lead or frontend co-lead on discord for assistance.
