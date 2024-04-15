@@ -23,7 +23,7 @@ There are a few things that you'll need to run the website locally.
 
 # Onboarding
 
-Something important to note: All development will be done on forks, regardless of whether or not you are a maintainer.
+Something important to note: All development will be done on forks, regardless of whether or not you are a maintainer. Please make sure you keep your fork up-to-date with the latest commit on the upstream (this) repository each time before you begin development. This is very important.
 
 Once you've obtained all of the prerequisites above, you can continue with the following instructions.
 
