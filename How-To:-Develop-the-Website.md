@@ -21,4 +21,14 @@ Once you've obtained all of the prerequisites above, you can continue with the f
 5. Run `pnpm dev`.
 6. Profit.
 
-If you need help, please contact a website co-lead or frontend co-lead on discord for assistance.
+If you need help, please contact a website co-lead or frontend co-lead on Discord for assistance.
+
+## How to get Discord OAuth Credentials
+
+> there are no good guides, so here's one from brilliantdeviation7:
+
+1. Go to the [Discord Developer Portal](https://discord.com/developers)
+2. Create a new application
+3. Go to the OAuth2 page
+4. Press `reset client secret` and copy the value
+5. Copy the client id
