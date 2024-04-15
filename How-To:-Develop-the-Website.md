@@ -11,11 +11,13 @@ There are a few things that you'll need to run the website locally.
 
 Once you've obtained all of the prerequisites above, you can continue with the following instructions.
 
-1. Create and populate your `.env` file (see the [.env.example](/AP-Students/website/blob/main/.env.example) file for a template)\
+1. Create a fork of this repository (find the fork button on [this page](/AP-Students/website) and click it).
+2. Clone the forked repository and enter it with your code editor.
+3. Create and populate your `.env` file (see the [.env.example](/AP-Students/website/blob/main/.env.example) file for a template)\
    Git will automatically ignore this file and **not** upload it to GitHub, so it is safe to store secrets.\
    Please DO NOT share any secrets you generate for this project. If someone asks you for credentials for this project, direct them to this page.
-2. Run `pnpm install`.
-3. Run `pnpm dev`.
-4. Profit.
+4. Run `pnpm install`.
+5. Run `pnpm dev`.
+6. Profit.
 
 If you need help, please contact a website co-lead or frontend co-lead on discord for assistance.
