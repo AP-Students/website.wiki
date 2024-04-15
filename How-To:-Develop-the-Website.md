@@ -23,6 +23,8 @@ There are a few things that you'll need to run the website locally.
 
 # Onboarding
 
+Something important to note: All development will be done on forks, regardless of whether or not you are a maintainer.
+
 Once you've obtained all of the prerequisites above, you can continue with the following instructions.
 
 1. Create a fork of this repository (find the fork button on [this page](/AP-Students/website) and click it).\
