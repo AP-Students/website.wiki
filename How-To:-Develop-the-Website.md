@@ -1,5 +1,7 @@
 !! This page is a work in progress!!
 
+# Prerequisites
+
 There are a few things that you'll need to run the website locally.
 
 1. NodeJS (^v20.xx.xx, recommend to install via [nvm](https://github.com/nvm-sh/nvm) or [nvs](https://github.com/jasongin/nvs))
@@ -8,6 +10,8 @@ There are a few things that you'll need to run the website locally.
  If you don't know what a docker-compose is, you should use the DigitalOcean offering.
 4. Discord Oauth Credentials (Follow these instructions: [#How to get Discord OAuth Credentials](https://github.com/AP-Students/website/wiki/How-To:-Develop-the-Website#how-to-get-discord-oauth-credentials))
 5. Google Oauth Credentials ([Guide from Google](https://developers.google.com/identity/gsi/web/guides/get-google-api-clientid))
+
+# Onboarding
 
 Once you've obtained all of the prerequisites above, you can continue with the following instructions.
 
