@@ -6,7 +6,7 @@ There are a few things that you'll need to run the website locally.
 2. PNPM (^v8.15.7, install via `npm i -g pnpm`, [pnpm.io](https://pnpm.io/installation))
 3. A PostgreSQL Database (Free from [DigitalOcean](https://www.digitalocean.com/products/managed-databases-postgresql) using your [GitHub Students Developer Pack](https://education.github.com/pack), or run locally via the included docker-compose file)\
  If you don't know what a docker-compose is, you should use the DigitalOcean offering.
-4. Discord Oauth Credentials (Follow these instructions: )
+4. Discord Oauth Credentials (Follow these instructions: #How to get Discord OAuth Credentials)
 5. Google Oauth Credentials ([Guide from Google](https://developers.google.com/identity/gsi/web/guides/get-google-api-clientid))
 
 Once you've obtained all of the prerequisites above, you can continue with the following instructions.
