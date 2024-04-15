@@ -13,7 +13,7 @@ There are a few things that you'll need to run the website locally.
 
 ## How to get Discord OAuth Credentials
 
-> There are no good guides, so here's one from brilliantdeviation7
+> There are no good guides, so here's one from brilliantdeviation7: [message permalink on discord](https://discord.com/channels/181970867549503489/1227068179399053453/1229172688623501452)
 
 1. Go to the [Discord Developer Portal](https://discord.com/developers)
 2. Create a new application
